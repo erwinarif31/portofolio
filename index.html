@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
     <meta charset="UTF-8">
@@ -23,12 +23,18 @@
     <nav class="navbar">
         <div class="container nav-content">
             <a href="#" class="logo">Erwin.</a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-            </ul>
+            <div class="nav-right">
+                <ul class="nav-links">
+                    <li><a href="#about" data-i18n="nav_about">About</a></li>
+                    <li><a href="#experience" data-i18n="nav_experience">Experience</a></li>
+                    <li><a href="#projects" data-i18n="nav_projects">Projects</a></li>
+                    <li><a href="#skills" data-i18n="nav_skills">Skills</a></li>
+                </ul>
+                <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
+                    <span class="lang-flag">🇬🇧</span>
+                    <span class="lang-label">EN</span>
+                </button>
+            </div>
         </div>
     </nav>
 
@@ -37,12 +43,12 @@
         <section id="hero" class="hero section">
             <div class="container hero-container">
                 <div class="hero-content">
-                    <p class="greeting">Hi, I'm</p>
+                    <p class="greeting" data-i18n="greeting">Hi, I'm</p>
                     <h1 class="name">Muhammad Erwin Arif</h1>
                     <h2 class="title">Full Stack <span class="gradient-text">Developer</span></h2>
-                    <p class="tagline">
-                        Results-driven developer with a strong back-end focus, specializing in building and optimizing
-                        scalable, high-performance applications.
+                    <p class="tagline" data-i18n="tagline">
+                        Results-driven developer specializing in building and optimizing
+                        scalable, high-performance applications from front-end to back-end.
                     </p>
                     <div class="social-links">
                         <a href="assets/resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener noreferrer"
@@ -50,7 +56,7 @@
                             <i data-lucide="file-text"></i> Resume
                         </a>
                         <a href="mailto:muherwinarif31@gmail.com" class="btn btn-primary" aria-label="Email Me">
-                            <i data-lucide="mail"></i> Email Me
+                            <i data-lucide="mail"></i> <span data-i18n="btn_email">Email Me</span>
                         </a>
                         <a href="https://www.linkedin.com/in/erwinarif/" target="_blank" rel="noopener noreferrer"
                             class="social-icon" aria-label="LinkedIn">
@@ -72,14 +78,14 @@
         <!-- ABOUT SECTION -->
         <section id="about" class="section">
             <div class="container">
-                <h2 class="section-title">About Me</h2>
+                <h2 class="section-title" data-i18n="about_title">About Me</h2>
                 <div class="card about-card">
-                    <p>
-                        I am a <strong>Results-driven Full Stack Developer</strong> with a strong back-end focus. I
-                        specialize in building and optimizing scalable, high-performance applications. My technical
+                    <p data-i18n="about_p1">
+                        I am a <strong>Results-driven Full Stack Developer</strong> specializing in building
+                        and optimizing scalable, high-performance applications. My technical
                         proficiency covers PHP, Python, TypeScript, and Go.
                     </p>
-                    <p>
+                    <p data-i18n="about_p2">
                         Throughout my career, I've had proven success in API development, database performance tuning,
                         and re-architecting complex systems to improve data integrity and the overall user experience.
                     </p>
@@ -90,7 +96,7 @@
         <!-- EXPERIENCE SECTION -->
         <section id="experience" class="section">
             <div class="container">
-                <h2 class="section-title">Work Experience</h2>
+                <h2 class="section-title" data-i18n="exp_title">Work Experience</h2>
                 <div class="timeline">
                     <!-- Experience 1 -->
                     <div class="timeline-item">
@@ -98,22 +104,23 @@
                         <div class="timeline-content card">
                             <div class="timeline-header">
                                 <h3>PT. Dignity Digital Space</h3>
-                                <span class="timeline-date">Aug 2025 - Present</span>
+                                <span class="timeline-date" data-i18n="exp1_date">Aug 2025 - Present</span>
                             </div>
                             <h4 class="role">Full Stack Developer</h4>
                             <p class="location">Makassar, Indonesia</p>
                             <ul>
-                                <li>Engineered the interoperability module for the SatuSehat platform, mapping legacy
-                                    medical records to HL7 FHIR standards to achieve 100% regulatory compliance with
-                                    Ministry of Health data requirements.</li>
-                                <li>Spearheaded the re-architecture of a legacy pharmacy management system, enforcing
-                                    strict data validation patterns which cut data-related support tickets by 50%.</li>
-                                <li>Converted 50+ high-fidelity UI/UX mockups into responsive, cross-browser compatible
-                                    interfaces.</li>
-                                <li>Overhauled database performance by optimizing SQL queries and implementing
-                                    aggressive indexing, slashing data retrieval latency by half.</li>
-                                <li>Partnered with QA engineers to streamline the defect lifecycle, reducing the average
-                                    time-to-fix by 30% during critical release windows.</li>
+                                <li data-i18n="exp1_li1">Engineered the interoperability module for the SatuSehat
+                                    platform, mapping legacy medical records to HL7 FHIR standards to achieve 100%
+                                    regulatory compliance with Ministry of Health data requirements.</li>
+                                <li data-i18n="exp1_li2">Spearheaded the re-architecture of a legacy pharmacy
+                                    management system, enforcing strict data validation patterns which cut data-related
+                                    support tickets by 50%.</li>
+                                <li data-i18n="exp1_li3">Converted 50+ high-fidelity UI/UX mockups into responsive,
+                                    cross-browser compatible interfaces.</li>
+                                <li data-i18n="exp1_li4">Overhauled database performance by optimizing SQL queries and
+                                    implementing aggressive indexing, slashing data retrieval latency by half.</li>
+                                <li data-i18n="exp1_li5">Partnered with QA engineers to streamline the defect lifecycle,
+                                    reducing the average time-to-fix by 30% during critical release windows.</li>
                             </ul>
                         </div>
                     </div>
@@ -124,17 +131,18 @@
                         <div class="timeline-content card">
                             <div class="timeline-header">
                                 <h3>CV. NPE Digital</h3>
-                                <span class="timeline-date">Jun 2024 - Jun 2025</span>
+                                <span class="timeline-date" data-i18n="exp2_date">Jun 2024 - Jun 2025</span>
                             </div>
                             <h4 class="role">Full Stack Developer</h4>
                             <p class="location">Makassar, Indonesia</p>
                             <ul>
-                                <li>Designed and launched a scalable student registration and payment portal for B.J.
-                                    Habibie Institute of Technology using the TALL Stack (Tailwind, Alpine.js, Laravel,
-                                    Livewire), successfully processing over 1,000 applications.</li>
-                                <li>Developed a robust service API using Express.js and Prisma ORM for a multi-tenant
-                                    academic system, serving two universities with a combined student body of over
-                                    1,000.</li>
+                                <li data-i18n="exp2_li1">Designed and launched a scalable student registration and
+                                    payment portal for B.J. Habibie Institute of Technology using the TALL Stack
+                                    (Tailwind, Alpine.js, Laravel, Livewire), successfully processing over 1,000
+                                    applications.</li>
+                                <li data-i18n="exp2_li2">Developed a robust service API using Express.js and Prisma ORM
+                                    for a multi-tenant academic system, serving two universities with a combined student
+                                    body of over 1,000.</li>
                             </ul>
                         </div>
                     </div>
@@ -145,17 +153,19 @@
                         <div class="timeline-content card">
                             <div class="timeline-header">
                                 <h3>PT. Inti Utama Solusindo (Pharos Group)</h3>
-                                <span class="timeline-date">Feb 2024 - Jun 2024</span>
+                                <span class="timeline-date" data-i18n="exp3_date">Feb 2024 - Jun 2024</span>
                             </div>
-                            <h4 class="role">Back-End Developer - Internship</h4>
+                            <h4 class="role" data-i18n="exp3_role">Back-End Developer - Internship</h4>
                             <p class="location">Jakarta, Indonesia</p>
                             <ul>
-                                <li>Implemented an asynchronous task queue using Celery and RabbitMQ to optimize a user
-                                    account duplication feature, reducing average processing time by 80%.</li>
-                                <li>Enabled seamless data integration with the 'Satu Sehat' national health platform and
-                                    secured patient data access with OAuth 2.0.</li>
-                                <li>Utilized SDUI framework to deliver reusable UI components.</li>
-                                <li>Collaborated with QA to troubleshoot and resolve back-end defects during UAT.</li>
+                                <li data-i18n="exp3_li1">Implemented an asynchronous task queue using Celery and
+                                    RabbitMQ to optimize a user account duplication feature, reducing average processing
+                                    time by 80%.</li>
+                                <li data-i18n="exp3_li2">Enabled seamless data integration with the 'Satu Sehat'
+                                    national health platform and secured patient data access with OAuth 2.0.</li>
+                                <li data-i18n="exp3_li3">Utilized SDUI framework to deliver reusable UI components.</li>
+                                <li data-i18n="exp3_li4">Collaborated with QA to troubleshoot and resolve back-end
+                                    defects during UAT.</li>
                             </ul>
                         </div>
                     </div>
@@ -166,33 +176,19 @@
         <!-- PROJECTS SECTION -->
         <section id="projects" class="section">
             <div class="container">
-                <h2 class="section-title">Projects</h2>
+                <h2 class="section-title" data-i18n="proj_title">Projects</h2>
                 <div class="grid-layout">
 
-                    <div class="card project-card">
-                        <div class="project-header">
-                            <i data-lucide="database" class="project-icon"></i>
-                            <h3>Capekka, SQL Practice Platform</h3>
+                    <a href="project-cms.html" class="card project-card">
+                        <div class="project-card-image">
+                            <img src="assets/images/cms-api/home-page.png"
+                                alt="Content Management System (CMS) API Preview" loading="lazy">
                         </div>
-                        <p class="project-desc">
-                            Architected and developed a HackerRank-style application in Go to facilitate university-wide
-                            database course exercises and final semester contests. Leveraged Go's native concurrency
-                            primitives (goroutines and channels) to manage over 500 simultaneous code submissions with
-                            99.9% uptime. Containerized with Docker.
-                        </p>
-                        <div class="tech-stack">
-                            <span>Go</span>
-                            <span>Docker</span>
-                            <span>SQL</span>
-                        </div>
-                    </div>
-
-                    <div class="card project-card">
                         <div class="project-header">
                             <i data-lucide="server" class="project-icon"></i>
                             <h3>Content Management System (CMS) API</h3>
                         </div>
-                        <p class="project-desc">
+                        <p class="project-desc" data-i18n="proj2_desc">
                             Developed a high-performance REST API for content management using Node.js and Express,
                             enhanced with TypeScript for strict type checking. Integrated Prisma ORM to streamline
                             database operations and ensure synchronization between schema and logic.
@@ -203,14 +199,59 @@
                             <span>TypeScript</span>
                             <span>Prisma</span>
                         </div>
-                    </div>
+                    </a>
 
-                    <div class="card project-card">
+                    <a href="project-admission.html" class="card project-card">
+                        <div class="project-card-image">
+                            <img src="assets/images/admission/ith-1.png" alt="Admission ITH Preview" loading="lazy">
+                        </div>
+                        <div class="project-header">
+                            <i data-lucide="graduation-cap" class="project-icon"></i>
+                            <h3 data-i18n="proj5_name">Admission ITH</h3>
+                        </div>
+                        <p class="project-desc" data-i18n="proj5_desc">
+                            Sistem penerimaan mahasiswa baru Institut Teknologi Hasanuddin — mengelola seluruh proses
+                            pendaftaran, seleksi, hingga pengumuman hasil secara digital dan transparan menggunakan
+                            arsitektur TALL Stack.
+                        </p>
+                        <div class="tech-stack">
+                            <span>Laravel</span>
+                            <span>Livewire</span>
+                            <span>Alpine.js</span>
+                            <span>Tailwind CSS</span>
+                        </div>
+                    </a>
+
+                    <a href="project-mbkm.html" class="card project-card">
+                        <div class="project-card-image">
+                            <img src="assets/images/mbkm/mbkm-1.png" alt="My MBKM Preview" loading="lazy">
+                        </div>
+                        <div class="project-header">
+                            <i data-lucide="book-open" class="project-icon"></i>
+                            <h3 data-i18n="proj6_name">My MBKM</h3>
+                        </div>
+                        <p class="project-desc" data-i18n="proj6_desc">
+                            Platform digital untuk membantu kampus mengelola, memantau, dan mengevaluasi program MBKM
+                            mahasiswa (Merdeka Belajar Kampus Merdeka) secara terpusat dengan role-based authentication.
+                        </p>
+                        <div class="tech-stack">
+                            <span>Express.js</span>
+                            <span>Prisma ORM</span>
+                            <span>Docker</span>
+                            <span>MySQL</span>
+                        </div>
+                    </a>
+
+                    <a href="project-npe.html" class="card project-card">
+                        <div class="project-card-image">
+                            <img src="assets/images/project-management/home-page.png"
+                                alt="NPE Project Management App Preview" loading="lazy">
+                        </div>
                         <div class="project-header">
                             <i data-lucide="trello" class="project-icon"></i>
-                            <h3>NPE Project Management App</h3>
+                            <h3 data-i18n="proj3_name">NPE Project Management App</h3>
                         </div>
-                        <p class="project-desc">
+                        <p class="project-desc" data-i18n="proj3_desc">
                             Built a full-stack project management application for an internal team at NPE Digital,
                             featuring task assignment, progress tracking, and deadline notifications. Developed the
                             complete back-end infrastructure and RESTful APIs using Laravel.
@@ -220,14 +261,18 @@
                             <span>PHP</span>
                             <span>RESTful APIs</span>
                         </div>
-                    </div>
+                    </a>
 
-                    <div class="card project-card">
+                    <a href="project-blog.html" class="card project-card">
+                        <div class="project-card-image">
+                            <img src="assets/images/blog/blog-2.jpeg" alt="Blog System Application Preview"
+                                loading="lazy">
+                        </div>
                         <div class="project-header">
                             <i data-lucide="layout" class="project-icon"></i>
-                            <h3>Blog System Application</h3>
+                            <h3 data-i18n="proj4_name">Blog System Application</h3>
                         </div>
-                        <p class="project-desc">
+                        <p class="project-desc" data-i18n="proj4_desc">
                             Built a full-featured blog system from the ground up to master the Laravel framework and
                             core MVC design patterns. Includes user authentication, post creation with rich text
                             editing, category/tag management, and an interactive comment system with likes.
@@ -237,7 +282,25 @@
                             <span>PHP</span>
                             <span>MVC</span>
                         </div>
-                    </div>
+                    </a>
+
+                    <a href="project-capekka.html" class="card project-card">
+                        <div class="project-header">
+                            <i data-lucide="database" class="project-icon"></i>
+                            <h3 data-i18n="proj1_name">Capekka, SQL Practice Platform</h3>
+                        </div>
+                        <p class="project-desc" data-i18n="proj1_desc">
+                            Architected and developed a HackerRank-style application in Go to facilitate university-wide
+                            database course exercises and final semester contests. Leveraged Go's native concurrency
+                            primitives (goroutines and channels) to manage over 500 simultaneous code submissions with
+                            99.9% uptime. Containerized with Docker.
+                        </p>
+                        <div class="tech-stack">
+                            <span>Go</span>
+                            <span>Docker</span>
+                            <span>SQL</span>
+                        </div>
+                    </a>
 
                 </div>
             </div>
@@ -246,11 +309,11 @@
         <!-- SKILLS SECTION -->
         <section id="skills" class="section">
             <div class="container">
-                <h2 class="section-title">Skills & Technologies</h2>
+                <h2 class="section-title" data-i18n="skills_title">Skills & Technologies</h2>
 
                 <div class="skills-container card">
                     <div class="skill-category">
-                        <h3>Languages</h3>
+                        <h3 data-i18n="skills_lang">Languages</h3>
                         <div class="skill-tags">
                             <span class="skill-tag">PHP</span>
                             <span class="skill-tag">Python</span>
@@ -263,7 +326,7 @@
                     </div>
 
                     <div class="skill-category">
-                        <h3>Frameworks & Libraries</h3>
+                        <h3 data-i18n="skills_fw">Frameworks & Libraries</h3>
                         <div class="skill-tags">
                             <span class="skill-tag">Laravel</span>
                             <span class="skill-tag">Livewire</span>
@@ -274,7 +337,7 @@
                     </div>
 
                     <div class="skill-category">
-                        <h3>Databases & ORM</h3>
+                        <h3 data-i18n="skills_db">Databases & ORM</h3>
                         <div class="skill-tags">
                             <span class="skill-tag">MySQL</span>
                             <span class="skill-tag">PostgreSQL</span>
@@ -284,7 +347,7 @@
                     </div>
 
                     <div class="skill-category">
-                        <h3>Tools & Architecture</h3>
+                        <h3 data-i18n="skills_tools">Tools & Architecture</h3>
                         <div class="skill-tags">
                             <span class="skill-tag">Git</span>
                             <span class="skill-tag">Docker</span>
@@ -303,20 +366,20 @@
         <!-- EDUCATION SECTION -->
         <section id="education" class="section">
             <div class="container">
-                <h2 class="section-title">Education</h2>
+                <h2 class="section-title" data-i18n="edu_title">Education</h2>
                 <div class="card education-card">
                     <div class="edu-header">
                         <div class="edu-title">
                             <h3>Universitas Hasanuddin</h3>
-                            <p class="degree">Bachelor of Information Systems</p>
+                            <p class="degree" data-i18n="edu_degree">Bachelor of Information Systems</p>
                         </div>
                         <div class="edu-meta">
                             <span class="edu-gpa">GPA: 3.96/4.00</span>
-                            <span class="edu-date">Aug 2021 - Feb 2026 (Expected)</span>
+                            <span class="edu-date" data-i18n="edu_date">Aug 2021 - Feb 2026 (Expected)</span>
                         </div>
                     </div>
                     <p class="location">Makassar, Indonesia</p>
-                    <div class="coursework">
+                    <div class="coursework" data-i18n="edu_coursework">
                         <strong>Relevant Coursework:</strong> Web Programming, Database Management System, Data
                         Structure and Algorithm, Advanced Database System
                     </div>
@@ -341,38 +404,13 @@
             </div>
         </div>
         <div class="copyright">
-            <p>&copy;
-                <script>document.write(new Date().getFullYear())</script> Muhammad Erwin Arif. All rights reserved.
+            <p data-i18n="copyright">&copy;
+            <p data-i18n="copyright">&copy; Muhammad Erwin Arif. All rights reserved.
             </p>
         </div>
     </footer>
 
-    <script>
-        // Initialize Lucide icons
-        lucide.createIcons();
-
-        // Smooth scroll for nav links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-            });
-        });
-
-        // Navbar blur on scroll
-        window.addEventListener('scroll', () => {
-            const nav = document.querySelector('.navbar');
-            if (window.scrollY > 50) {
-                nav.style.backgroundColor = 'rgba(10, 10, 10, 0.85)';
-                nav.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.5)';
-            } else {
-                nav.style.backgroundColor = 'rgba(10, 10, 10, 0.5)';
-                nav.style.boxShadow = 'none';
-            }
-        });
-    </script>
+    <script src="script.js"></script>
 </body>
 
 </html>

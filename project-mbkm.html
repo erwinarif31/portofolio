@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My MBKM | Muhammad Erwin Arif</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="blob-bg"></div>
+    <div class="blob-bg blob-2"></div>
+
+    <nav class="navbar">
+        <div class="container nav-content" style="justify-content: space-between;">
+            <a href="index.html" class="logo"
+                style="display: flex; align-items: center; gap: 0.5rem; font-size: 1.2rem;">
+                <i data-lucide="arrow-left" class="icon-sm"></i> <span data-i18n="nav_back">Back to Portfolio</span>
+            </a>
+            <div class="nav-right">
+                <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
+                    <span class="lang-flag">🇮🇩</span>
+                    <span class="lang-label">ID</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="project-detail-page">
+        <section class="section" style="padding-top: 150px;">
+            <div class="container">
+                <div class="project-header">
+                    <i data-lucide="book-open" class="project-icon"
+                        style="width: 48px; height: 48px; margin-bottom: 1rem;"></i>
+                    <h1 class="name" style="font-size: 3rem; margin-bottom: 1rem;" data-i18n="mbkm_title">My MBKM</h1>
+                    <div class="tech-stack" style="justify-content: flex-start; margin-bottom: 2rem;">
+                        <span>Express.js</span>
+                        <span>Prisma ORM</span>
+                        <span>Docker</span>
+                        <span>MySQL</span>
+                        <span>JWT</span>
+                    </div>
+                </div>
+
+                <div class="project-gallery">
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/mbkm/mbkm-1.png" alt="Dashboard Utama MBKM" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/mbkm/mbkm-2.png" alt="Halaman Pendaftaran Kegiatan" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/mbkm/mbkm-3.png" alt="Monitoring Progress Mahasiswa" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/mbkm/mbkm-4.png" alt="Laporan dan Rekap Data" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card about-card">
+                    <h2 class="section-title" style="margin-bottom: 1.5rem; font-size: 1.5rem;">Overview</h2>
+                    <p data-i18n="mbkm_p1"
+                        style="line-height: 1.8; font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                        My MBKM merupakan sistem informasi akademik yang dikembangkan untuk mendukung implementasi
+                        program Kampus Merdeka (MBKM) di lingkungan perguruan tinggi. Sistem ini menggantikan proses
+                        manual berbasis spreadsheet yang rawan error dan tidak skalabel.
+                    </p>
+                    <p data-i18n="mbkm_p2"
+                        style="line-height: 1.8; font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                        Dengan My MBKM, seluruh stakeholder — mahasiswa, dosen pembimbing, koordinator prodi, hingga
+                        pimpinan fakultas — memiliki satu dashboard terpusat untuk memantau perkembangan program MBKM
+                        secara real-time. Sistem ini menyediakan fitur komprehensif seperti multi-role authentication,
+                        pendaftaran kegiatan, logbook mingguan, approval berjenjang, konversi SKS otomatis, serta
+                        dashboard analitik.
+                    </p>
+                    <p data-i18n="mbkm_p3"
+                        style="line-height: 1.8; font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                        Aplikasi ini dibangun menggunakan Express.js sebagai backend framework dengan arsitektur
+                        modular. ORM Prisma digunakan untuk type-safety, auto-completion, dan migrasi database yang
+                        mudah. Seluruh sistem, termasuk MySQL dan Nginx, dikontainerisasi dengan Docker dan Docker
+                        Compose dalam satu konfigurasi deklaratif, memastikan konsistensi environment antara development
+                        dan production.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h2>Muhammad Erwin Arif</h2>
+                <p>Full Stack Developer</p>
+            </div>
+            <div class="footer-links social-links">
+                <a href="mailto:muherwinarif31@gmail.com" class="social-icon" aria-label="Email"><i
+                        data-lucide="mail"></i></a>
+                <a href="https://www.linkedin.com/in/erwinarif/" target="_blank" rel="noopener noreferrer"
+                    class="social-icon" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                <a href="https://github.com/erwinarif31" target="_blank" rel="noopener noreferrer" class="social-icon"
+                    aria-label="GitHub"><i data-lucide="github"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p data-i18n="copyright">&copy; Muhammad Erwin Arif. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

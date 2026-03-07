@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission ITH | Muhammad Erwin Arif</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="blob-bg"></div>
+    <div class="blob-bg blob-2"></div>
+
+    <nav class="navbar">
+        <div class="container nav-content" style="justify-content: space-between;">
+            <a href="index.html" class="logo"
+                style="display: flex; align-items: center; gap: 0.5rem; font-size: 1.2rem;">
+                <i data-lucide="arrow-left" class="icon-sm"></i> <span data-i18n="nav_back">Back to Portfolio</span>
+            </a>
+            <div class="nav-right">
+                <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
+                    <span class="lang-flag">🇮🇩</span>
+                    <span class="lang-label">ID</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="project-detail-page">
+        <section class="section" style="padding-top: 150px;">
+            <div class="container">
+                <div class="project-header">
+                    <i data-lucide="graduation-cap" class="project-icon"
+                        style="width: 48px; height: 48px; margin-bottom: 1rem;"></i>
+                    <h1 class="name" style="font-size: 3rem; margin-bottom: 1rem;" data-i18n="admission_title">Admission
+                        ITH</h1>
+                    <div class="tech-stack" style="justify-content: flex-start; margin-bottom: 2rem;">
+                        <span>Laravel</span>
+                        <span>Livewire</span>
+                        <span>Alpine.js</span>
+                        <span>Tailwind CSS</span>
+                        <span>TALL Stack</span>
+                    </div>
+                </div>
+
+                <div class="project-gallery">
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/admission/ith-1.png" alt="Halaman Landing & Informasi PMB"
+                                loading="lazy">
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/admission/ith-2.png" alt="Form Pendaftaran Online" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/admission/ith-3.png" alt="Dashboard Calon Mahasiswa" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/admission/ith-4.png" alt="Panel Admin — Verifikasi Berkas"
+                                loading="lazy">
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/admission/ith-5.png" alt="Halaman Seleksi & Penilaian"
+                                loading="lazy">
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <div class="gallery-image-wrapper">
+                            <img src="assets/images/admission/ith-6.png" alt="Pengumuman Hasil Seleksi" loading="lazy">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card about-card">
+                    <h2 class="section-title" style="margin-bottom: 1.5rem; font-size: 1.5rem;">Overview</h2>
+                    <p data-i18n="admission_p1"
+                        style="line-height: 1.8; font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                        Admission ITH adalah sistem informasi penerimaan mahasiswa baru yang dibangun untuk Institut
+                        Teknologi Hasanuddin (ITH). Sistem ini hadir untuk menjawab kebutuhan digitalisasi proses
+                        penerimaan yang sebelumnya berjalan secara manual dan konvensional — mulai dari pengisian
+                        formulir kertas, antrian fisik, hingga pengumuman via mading kampus yang tidak efisien.
+                    </p>
+                    <p data-i18n="admission_p2"
+                        style="line-height: 1.8; font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                        Dengan Admission ITH, seluruh siklus penerimaan mahasiswa baru dapat berjalan sepenuhnya secara
+                        online. Calon mahasiswa dapat mendaftar dari mana saja, mengunggah dokumen persyaratan, memantau
+                        status pendaftaran secara real-time, hingga menerima pengumuman hasil seleksi langsung melalui
+                        platform — tanpa perlu hadir secara fisik ke kampus.
+                    </p>
+                    <p data-i18n="admission_p3"
+                        style="line-height: 1.8; font-size: 1.1rem; color: var(--text-secondary); margin-bottom: 1rem;">
+                        Proyek ini menggunakan pendekatan TALL Stack — kombinasi Tailwind CSS, Alpine.js, Livewire, dan
+                        Laravel — yang memungkinkan pengembangan antarmuka yang reaktif dan modern tanpa harus
+                        meninggalkan ekosistem PHP/Laravel. Livewire menjadi tulang punggung interaktivitas, sementara
+                        Alpine.js mengisi peran untuk UI behavior ringan. Sistem ini memuat berbagai fitur unggulan
+                        seperti pendaftaran multi-jalur, verifikasi berkas berjenjang, dashboard real-time, sistem
+                        scoring terintegrasi, hingga notifikasi otomatis untuk menjaga transparansi dan efisiensi.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h2>Muhammad Erwin Arif</h2>
+                <p>Full Stack Developer</p>
+            </div>
+            <div class="footer-links social-links">
+                <a href="mailto:muherwinarif31@gmail.com" class="social-icon" aria-label="Email"><i
+                        data-lucide="mail"></i></a>
+                <a href="https://www.linkedin.com/in/erwinarif/" target="_blank" rel="noopener noreferrer"
+                    class="social-icon" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                <a href="https://github.com/erwinarif31" target="_blank" rel="noopener noreferrer" class="social-icon"
+                    aria-label="GitHub"><i data-lucide="github"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p data-i18n="copyright">&copy; Muhammad Erwin Arif. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

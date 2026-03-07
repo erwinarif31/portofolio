@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Capekka, SQL Practice Platform | Muhammad Erwin Arif</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div class="blob-bg"></div>
+    <div class="blob-bg blob-2"></div>
+
+    <nav class="navbar">
+        <div class="container nav-content" style="justify-content: space-between;">
+            <a href="index.html" class="logo"
+                style="display: flex; align-items: center; gap: 0.5rem; font-size: 1.2rem;">
+                <i data-lucide="arrow-left" class="icon-sm"></i> <span data-i18n="nav_back">Back to Portfolio</span>
+            </a>
+            <div class="nav-right">
+                <button id="lang-toggle" class="lang-toggle" aria-label="Toggle language">
+                    <span class="lang-flag">🇮🇩</span>
+                    <span class="lang-label">ID</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="project-detail-page">
+        <section class="section" style="padding-top: 150px;">
+            <div class="container">
+                <div class="project-header">
+                    <i data-lucide="database" class="project-icon"
+                        style="width: 48px; height: 48px; margin-bottom: 1rem;"></i>
+                    <h1 class="name" style="font-size: 3rem; margin-bottom: 1rem;" data-i18n="proj1_name">Capekka, SQL
+                        Practice Platform</h1>
+                    <div class="tech-stack" style="justify-content: flex-start; margin-bottom: 2rem;">
+                        <span>Go</span>
+                        <span>Docker</span>
+                        <span>SQL</span>
+                    </div>
+                </div>
+
+
+
+                <div class="card about-card">
+                    <h2 class="section-title" style="margin-bottom: 1.5rem; font-size: 1.5rem;">Overview</h2>
+                    <p data-i18n="proj1_full_desc"
+                        style="line-height: 1.8; font-size: 1.1rem; color: var(--text-secondary);">
+                        Architected and developed a HackerRank-style application in Go to facilitate university-wide
+                        database course exercises and final semester contests. To handle significant load, the
+                        application leveraged Go's native concurrency primitives (goroutines and channels) to
+                        efficiently manage and execute over 500 simultaneous code submissions during peak contest
+                        periods, maintaining 99.9% uptime. The application and its database were also containerized
+                        using Docker, which simplified deployment for university lab environments and reduced setup time
+                        for teaching assistants by 90%.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-info">
+                <h2>Muhammad Erwin Arif</h2>
+                <p>Full Stack Developer</p>
+            </div>
+            <div class="footer-links social-links">
+                <a href="mailto:muherwinarif31@gmail.com" class="social-icon" aria-label="Email"><i
+                        data-lucide="mail"></i></a>
+                <a href="https://www.linkedin.com/in/erwinarif/" target="_blank" rel="noopener noreferrer"
+                    class="social-icon" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                <a href="https://github.com/erwinarif31" target="_blank" rel="noopener noreferrer" class="social-icon"
+                    aria-label="GitHub"><i data-lucide="github"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            <p data-i18n="copyright">&copy; Muhammad Erwin Arif. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
